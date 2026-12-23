@@ -6,7 +6,7 @@
 
 <script>
 import eventos from '../services/eventos'
-import Item from './Item'
+import Item from './Item.vue'
 import Utils from '../helpers/Utils'
 export default {
   name: 'Timeline',

@@ -40,7 +40,6 @@
 </template>
 
 <script>
-    import check from '../assets/img/icons/check.svg'
     import Utils from '../helpers/Utils'
     export default {
         name: 'Item',

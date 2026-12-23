@@ -5,7 +5,7 @@
 </template>
 
 <script>
-import Timeline from './components/Timeline'
+import Timeline from './components/Timeline.vue'
 
 export default {
   name: 'app',
